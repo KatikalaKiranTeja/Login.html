@@ -1,0 +1,64 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+   
+    <title>Log in page</title>
+    
+</head>
+<body>
+    <h2 style="text-align: center;">LogIn</h2>
+      
+      <lable style="text-align: center;">Username/Email Id : </lable><br>
+      <input type="id", id="Username", name="Username" required><br><br>
+
+      <lable for="Password">Password : </lable><br>
+      <input type="id", id="Password", name="Password" required><br><br>
+
+      <input type="submit" value="LogIn">
+</body>
+</html> -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Log in page</title>
+    <style>
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            font-family: Arial, sans-serif;
+        }
+        .login-container {
+            text-align: center;
+            border: 1px solid #918a8a;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(143, 138, 138, 0.1);
+        }
+        input[type="text"], input[type="password"] {
+            width: 80%;
+            padding: 8px;
+            margin-top: 5px;
+            margin-bottom: 15px;
+        }
+        input[type="submit"] {
+            padding: 10px 20px;
+        }
+    </style>
+</head>
+<body>
+    <div class="login-container">
+        <h2>LogIn</h2>
+        <label for="Username">Username/Email Id:</label><br>
+        <input type="text" id="Username" name="Username" required><br>
+
+        <label for="Password">Password:</label><br>
+        <input type="password" id="Password" name="Password" required><br>
+
+        <input type="submit" value="LogIn">
+    </div>
+</body>
+</html>
